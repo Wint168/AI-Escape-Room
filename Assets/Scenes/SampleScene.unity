@@ -745,6 +745,7 @@ GameObject:
   - component: {fileID: 714564937}
   - component: {fileID: 714564936}
   - component: {fileID: 714564938}
+  - component: {fileID: 714564939}
   m_Layer: 0
   m_Name: Player
   m_TagString: Untagged
@@ -809,6 +810,22 @@ MonoBehaviour:
   moveSpeed: 4
   mouseSensitivity: 2
   gravity: -20
+  interactionDistance: 3
+  interactionLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+--- !u!114 &714564939
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 714564935}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a1b2c3d4e5f6478899aabbccddeeff01, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EscapeRoomPuzzle
 --- !u!1 &832575517
 GameObject:
   m_ObjectHideFlags: 0
